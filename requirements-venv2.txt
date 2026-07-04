@@ -1,0 +1,4 @@
+imageio
+imageio-ffmpeg
+pygame
+world_engine @git+https://github.com/Overworldai/world_engine.git

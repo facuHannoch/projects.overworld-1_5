@@ -1,0 +1,17 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+torch>=2.7
+torchaudio
+torchvision
+diffusers
+transformers
+tensordict
+accelerate
+einops
+ftfy
+
+imageio
+imageio-ffmpeg
+pygame
+
+world_engine @ git+https://github.com/Overworldai/world_engine.git
